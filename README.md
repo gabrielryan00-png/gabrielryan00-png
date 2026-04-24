@@ -7,6 +7,7 @@ Trabalho na interseção entre **sistemas de informação em saúde**, **ciênci
 
 - **[IPL-APS](https://github.com/gabrielryan00-png/IPL-APS)** — Índice de Prioridade Laboratorial para Atenção Primária. Sistema de triagem clínica rodando em produção nas USFs de Suzano: ingere laudos, calcula score composto de 7 dimensões, identifica padrões sinérgicos (nefropatia diabética, DRC + anemia, síndrome metabólica) e mapeia gaps de cuidado por território.
 - **Extensões em desenvolvimento:** IPV (vacinal) e IRAF (risco agudo/funcional).
+- ** SISTEMA DE MAPEAMENTO DE OUVIDORIAS PARA GESTÃO PUBLICA
 
 ### Formação
 
